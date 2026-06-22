@@ -1,0 +1,15 @@
+body{
+    size: 300px;
+    background-color: rgb(5, 17, 83);
+    background-size: cover;
+    text-align: center;
+}
+
+img{
+    margin-top: 50px;
+    width: 300px;
+    border-radius: 50px;
+}
+h1,i,p{
+    color: rgb(191, 206, 235);
+}
